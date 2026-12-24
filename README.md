@@ -14,7 +14,7 @@
 <p align="center">
   <img src="docs/images/overview.png" alt="Steam 聊天里的自动回复面板" width="640">
   <br>
-  <sub>界面截图belike。</sub>
+  <sub>界面截图belike</sub>
 </p>
 
 ## 功能
@@ -50,7 +50,7 @@
 <p align="center">
   <img src="docs/images/powershell.png" width="640" alt="表情/贴纸选择器">
   <br>
-  <sub>双击后belike(其实我感觉你完全没必要读一下内容)</sub>
+  <sub>双击后belike(其实我感觉你完全没必要读以下内容)</sub>
 </p>
 
 
