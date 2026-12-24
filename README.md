@@ -208,4 +208,6 @@ node tests/auto-start.test.mjs
 
 ## 许可证
 
-当前项目未附带开源许可证。如果要公开分发、允许他人修改再发布，请先补充一份许可证（例如 MIT、Apache-2.0 或 GPL）。
+本项目采用 [MIT License](LICENSE) 开源。
+
+Copyright (c) 2026 十三月 (shisanyue13)
