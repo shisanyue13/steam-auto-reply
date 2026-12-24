@@ -3,7 +3,7 @@
 和我的大肥鱼一起制作
 
 <p align="center">
-  <img src="docs/images/Aha!.png" alt="" width="900">
+  <img src="docs/images/Aha!.png" alt="" width="640">
   <br>
   <sub>发现错误而感到兴奋的大肥鱼belike</sub>
 </p>
@@ -12,7 +12,7 @@
 能够给你的好友定时发送一个塔菲大头贴纸（当然你得先自己有我爹贴纸），或者在收到“区”的时候回复“？！区区？！”（当然这完全可自定义）
 
 <p align="center">
-  <img src="docs/images/overview.png" alt="Steam 聊天里的自动回复面板" width="900">
+  <img src="docs/images/overview.png" alt="Steam 聊天里的自动回复面板" width="640">
   <br>
   <sub>界面截图belike。</sub>
 </p>
@@ -30,7 +30,7 @@
 - **自动启动**：可选开启「Steam 启动后自动运行」，之后正常启动 Steam 即可，不需要手动输入调试命令。
 
 <p align="center">
-  <img src="docs/images/continuous-send.png" alt="" width="900">
+  <img src="docs/images/continuous-send.png" alt="" width="640">
   <br>
   <sub>对话对象、规则和持续发送都能折叠整理。持续发送可在后台继续，限流结束后自动恢复</sub>
 </p>
@@ -46,6 +46,14 @@
 需要 Windows、Steam 桌面客户端，以及 [Node.js 22 或更高版本](https://nodejs.org/)。不需要安装 npm 依赖。
 
 1. 双击 `启动自动回复.cmd`。
+
+<p align="center">
+  <img src="docs/images/powershell.png" width="640" alt="表情/贴纸选择器">
+  <br>
+  <sub>双击后belike(其实我感觉你完全没必要读一下内容)</sub>
+</p>
+
+
 2. 在启动控制台里选择：
    - `2`：开启「Steam 启动后自动运行本工具」，推荐。之后正常启动 Steam 就会自动运行；
    - `1`：现在立即启动一次。
